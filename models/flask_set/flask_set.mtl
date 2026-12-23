@@ -1,0 +1,27 @@
+newmtl lab_glass
+Ka 0.18 0.22 0.24
+Kd 0.85 0.93 0.96
+Ks 0.95 0.98 1.00
+Ns 128.0
+d 0.34
+
+newmtl liquid_yellow
+Ka 0.25 0.22 0.06
+Kd 0.88 0.80 0.26
+Ks 0.45 0.45 0.25
+Ns 48.0
+d 1.0
+
+newmtl liquid_pink
+Ka 0.28 0.12 0.15
+Kd 0.88 0.46 0.52
+Ks 0.45 0.35 0.38
+Ns 48.0
+d 1.0
+
+newmtl liquid_pale
+Ka 0.18 0.22 0.18
+Kd 0.76 0.82 0.72
+Ks 0.48 0.50 0.45
+Ns 54.0
+d 1.0

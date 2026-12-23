@@ -1,0 +1,10 @@
+out/
+build/
+.vs/
+vcpkg_installed/
+*.user
+*.pdb
+*.bak
+# Ignore compiled C++ object files, but keep 3D Wavefront .obj models!
+*.obj
+!models/**/*.obj

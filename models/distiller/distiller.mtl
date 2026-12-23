@@ -1,0 +1,20 @@
+newmtl brass_metal
+Ka 0.22 0.18 0.09
+Kd 0.68 0.56 0.30
+Ks 0.80 0.72 0.45
+Ns 84.0
+d 1.0
+
+newmtl dark_iron
+Ka 0.08 0.08 0.09
+Kd 0.22 0.23 0.25
+Ks 0.45 0.45 0.48
+Ns 48.0
+d 1.0
+
+newmtl condenser_glass
+Ka 0.18 0.22 0.25
+Kd 0.84 0.92 0.96
+Ks 0.96 0.98 1.00
+Ns 128.0
+d 0.38
